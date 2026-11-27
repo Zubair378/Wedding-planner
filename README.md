@@ -94,7 +94,7 @@ Update this table to reflect the actual work completed by each member. Each memb
 
 - GitHub repository: https://github.com/Zubair378/Wedding-planner
 - Contact email: zubairtari237@gmail.com
-- Vercel deployment: add the deployment URL if the bonus deployment is completed.
+- Vercel deployment: https://wedding-planner-kohl-theta.vercel.app/
 - Video demo: add the recording link after recording.
 
 ## AI tools
