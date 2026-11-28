@@ -97,7 +97,7 @@ All three group members contributed real code and commits visible in the shared 
 - GitHub repository: https://github.com/Zubair378/Wedding-planner
 - Contact email: zubairtari237@gmail.com
 - Vercel deployment: https://wedding-planner-kohl-theta.vercel.app/
-- Video demo: add the recording link after recording.
+- Video demo: [Google Drive Link:](https://drive.google.com/file/d/1Y-wLP0glQRQPW4YwxJE1-rGHlN65r-kF/view?usp=sharing)
 
 ## AI tools
 
