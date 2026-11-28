@@ -28,11 +28,15 @@ export default async function GuestDetail({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const guest = guests.find((x) => x.id === id);
+  const index = guests.findIndex((x) => x.id === id);
+  const guest = index >= 0 ? guests[index] : undefined;
 
   if (!guest) {
     notFound();
   }
+
+  const prevGuest = index > 0 ? guests[index - 1] : null;
+  const nextGuest = index < guests.length - 1 ? guests[index + 1] : null;
 
   return (
     <main className="page-shell">
@@ -72,6 +76,29 @@ export default async function GuestDetail({
             <Link className="btn-outline" href="/rsvp">
               Update via RSVP
             </Link>
+          </div>
+
+          <div className="mt-6 flex items-center justify-between border-t border-[#eee8df] pt-4 font-sans text-xs text-[#355c61]">
+            {prevGuest ? (
+              <Link
+                href={`/guests/${prevGuest.id}`}
+                className="underline decoration-[#65aaa0] underline-offset-4 hover:text-[#d47e6c]"
+              >
+                ← {prevGuest.name}
+              </Link>
+            ) : (
+              <span className="muted">First guest</span>
+            )}
+            {nextGuest ? (
+              <Link
+                href={`/guests/${nextGuest.id}`}
+                className="underline decoration-[#65aaa0] underline-offset-4 hover:text-[#d47e6c]"
+              >
+                {nextGuest.name} →
+              </Link>
+            ) : (
+              <span className="muted">Last guest</span>
+            )}
           </div>
         </SectionCard>
       </div>
