@@ -17,6 +17,7 @@ export default function Dashboard() {
   const totalBudget = budgetItems.reduce((sum, item) => sum + item.amount, 0);
   const confirmedGuests = guests.filter((g) => g.status === "Confirmed").length;
   const pendingGuests = guests.filter((g) => g.status === "Pending").length;
+  const declinedGuests = guests.filter((g) => g.status === "Declined").length;
 
   return (
     <main className="page-shell">
@@ -89,7 +90,7 @@ export default function Dashboard() {
           linkLabel="OPEN GUEST BOOK →"
         >
           <p className="muted sans mb-4 text-sm">
-            {confirmedGuests} confirmed · {pendingGuests} awaiting response
+            {confirmedGuests} confirmed · {pendingGuests} awaiting response · {declinedGuests} declined
           </p>
           {guests.slice(0, 4).map((g) => (
             <div
