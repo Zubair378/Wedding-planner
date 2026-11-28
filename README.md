@@ -84,13 +84,13 @@ The photographs remain hosted by their respective publishers/venues; Ever After 
 
 ## Contributions
 
-Update this table to reflect the actual work completed by each member. Each member must have a real code contribution and commits visible in the shared Git history.
+All three group members contributed real code and commits visible in the shared Git history:
 
-| Member | Suggested area (confirm actual contribution) |
+| Member | Pages and components built |
 |---|---|
-| Noor Fatima — 24I-2012 | Homepage, destination visual system, shared layout and dashboard |
-| Muhammad Zubair — 24I-2095 | Guest list, search/filter and guest detail route |
-| Hamayun — 24K-2011 | Vendors, budget, checklist and RSVP interactions |
+| Noor Fatima — 24I-2012 (`Blink-XX`) | Homepage (`DestinationHome`), destination visual system, shared `Navbar`/`Footer`/`layout.tsx`, and `dashboard` overview |
+| Muhammad Zubair — 24I-2095 (`Zubair378`) | Venue explorer (`VenueExplorer`, `VenueCard`), `GuestManager` (search/filter/sort), dynamic `/guests/[id]` route, `/contact` (`ContactForm`), and `not-found.tsx`/`loading.tsx` |
+| Hamayun — 24K-2011 (`FlyingxMascot`) | Vendors directory (`VendorCard` + summary stats), `BudgetTracker`, `Checklist`, `RSVPForm`, and shared UI primitives (`StatCard`, `StatusBadge`, `ProgressBar`) |
 
 ## Links
 
