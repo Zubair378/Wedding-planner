@@ -7,6 +7,8 @@
 - **Members:** Noor Fatima (24I-2012), Muhammad Zubair (24I-2095), Hamayun (24K-2011)
 
 Ever After is a destination-wedding discovery and planning frontend. Its Swiss Alpine edition helps visitors explore real castle, lakeside, alpine and vineyard wedding locations, view visual inspiration and follow official venue enquiry links. The planning studio also includes guest management, vendor listings, a budget tracker, a wedding checklist and an RSVP form. The application uses local mock data and client-side React state; it has no backend, database or real authentication.
+So this is our basically all the working and below is the complete detail
+
 
 ## Run locally
 
